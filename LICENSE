@@ -7,16 +7,22 @@ sample of the author's work. It is NOT open-source software.
 
 PERMITTED
   - Viewing and reading the source in this repository.
+  - Cloning or downloading this repository, copying its files into a lab
+    of your own, and running its code there, as the article and the README
+    describe, including the temporary files and directories its runs create
+    and remove, and the permission demonstration that needs root. The
+    article is
+    https://revisualized.com/articles/what-a-bounded-blast-radius-still-lets-through .
 
 NOT PERMITTED without the author's prior written permission
   - Copying, reproducing, or redistributing the code, in whole or in part.
-  - Using the code, or any substantial portion of it, in any project,
-    product, or service, whether commercial or non-commercial.
+  - Using the code, or any substantial portion of it, in any other
+    project, product, or service, whether commercial or non-commercial.
   - Modifying the code or creating derivative works from it.
   - Removing or altering the authorship, copyright, or origin notices.
 
 No license to any intellectual property is granted, express or implied,
-beyond the limited right to view the source as published here.
+beyond the limited rights listed under PERMITTED.
 
 The author's articles and projects are at https://revisualized.com .
 
